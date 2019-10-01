@@ -12,4 +12,4 @@ Un cop rebudes les dues IP's, el ADM MF actualitza el fitxer HOSTS.TXT per scp.
 
 __En el cas d'un nou usuari, s'hauria de notificar al ADM MF del nou host. I aquest l'afegiria al hosts.txt i a traves de scp ho actualitzaria a la resta de hosts.__
 
-Fila 3
+
