@@ -7,5 +7,5 @@
 4.  Para finalizar el administrador de host tiene que fusionar el archivo descargado con el local
 
 ```bash
-cat hosts.txt >> /etc/hosts
+cat hosts.txt > /etc/hosts
 ```
