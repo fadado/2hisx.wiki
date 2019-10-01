@@ -5,3 +5,7 @@
 3.  Jorge notifica por correo que hay una nueva actualización y lo cuelga en un ftp público en la ip `10.20.30.40` usuario `anonymous` el archivo `hosts.txt`.
     
 4.  Para finalizar el administrador de host tiene que fusionar el archivo descargado con el local
+
+```bash
+cat hosts.txt >> /etc/hosts
+```
