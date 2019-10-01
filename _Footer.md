@@ -1,7 +1,13 @@
-1.  Los administradores de hosts notifican al administrador master file (helen) por telefono **93 658 84 85** o email `marisol@host.com` en horario laboral la ip que quieres añadir y modificar al archivo host con su respectivo domain name.
-    
-2.  Helen modifica el archivo general con los nuevos cambios.
-    
-3.  Helen notifica por correo que hay una nueva actualización y lo cuelga en un ftp público en la ip `10.20.30.40` usuario `anonymous` el archivo `hosts.txt`.
-    
-4.  Para finalizar el administrador de host tiene que fusionar el archivo descargado con el local.
+# Internet sense DNS  
++ i18 ADM HOST  
++ i13 ADM HOST  
++ i17 ADM MF  
+
+
+> El i18 notifica la seva IP (10.200.243.218) via correu al ADM MF.  
+El i13 notifica la seva IP (10.200.243.213) via correu al ADM MF.  
+Un cop rebudes les dues IP's, el ADM MF actualitza el fitxer HOSTS.TXT per scp.  
+
+__En el cas d'un nou usuari, s'hauria de notificar al ADM MF del nou host. I aquest l'afegiria al hosts.txt i a traves de scp ho actualitzaria a la resta de hosts.__
+
+Fila 3
