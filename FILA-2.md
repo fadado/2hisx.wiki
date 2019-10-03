@@ -2,7 +2,7 @@
 * Marc Gómez
 * Jorge Pastor
 * Pau Martin
-* Sergi
+* Sergi Castellà
 
 **Explicación:**
 
