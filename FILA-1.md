@@ -1,11 +1,11 @@
 # PRÁCTICA INTERNET ABANS DE DNS
 
 ### Autores:
-+ Miguel Amorós
-+ Walid El Harrak
-+ Jordi Quirós
-+ Pere Canet
-+ Adrián Quintero
+> Miguel Amorós  
+> Walid El Harrak  
+> Jordi Quirós  
+> Pere Canet  
+> Adrián Quintero  
 
 - Para esta práctica utilizaremos dos ficheros:
   + __HOSTS.TXT__
