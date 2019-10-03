@@ -18,7 +18,7 @@ __Condicions dels registres:__
 + Un registre no pot estar repetit al MF.txt, si un client solicita un domini ja existent al nostre MF.txt li notificarem que ha de modificar el seu domini.
 
 __Exemple local.txt:__  
-
+10.200.243.217  i17.escoladeltreball.org
 
 
 __Exemple MF.txt actualitzat:__  
