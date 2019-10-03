@@ -21,7 +21,7 @@ cat hosts.txt /etc/hosts | sort -u > /etc/hosts
 ```
 **Anexo**
 
-hosts.txt
+Ejemplo hosts.txt
 
 10.200.243.212 www.websergi.com  
 10.200.243.210 www.servpau.es  
