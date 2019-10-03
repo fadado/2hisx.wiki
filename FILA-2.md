@@ -19,4 +19,12 @@ cat hosts.txt /etc/hosts | sort -u > /etc/hosts
 ```bash
 <ip>	www.mydomain.org	mydomain.org
 ```
+**Anexo**
+
+hosts.txt
+
+10.200.243.212 www.websergi.com
+10.200.243.210 www.servpau.es
+10.200.243.209 www.jorgeweb.com
+10.200.243.208 www.marcserv.com 
 
