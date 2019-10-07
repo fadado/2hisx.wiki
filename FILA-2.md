@@ -34,5 +34,22 @@ cat hosts.txt /etc/hosts | sort -u > /etc/hosts
 10.200.243.212 www.websergi.com  
 10.200.243.210 www.servpau.es  
 10.200.243.209 www.jorgeweb.com  
-10.200.243.208 www.marcserv.com   
+10.200.243.208 www.marcserv.com  
+
+**Cómo** obtener el fichero hosts.txt, mediante *ssh*:
+
+```
+\# scp anonymous@10.200.243.209://home/anonymous/hosts.txt .
+
+The authenticity of host '10.200.243.209 (10.200.243.209)' can't be established.
+ECDSA key fingerprint is SHA256:aLzG....
+ECDSA key fingerprint is MD5:58:....  
+Are you sure you want to continue connecting (yes/no)? yes  
+  
+Warning: Permanently added '10.200.243.209' (ECDSA) to the list of known hosts.
+anonymous@10.200.243.209's password: 
+hosts.txt                                       100%  158   220.3KB/s   00:00    
+\# ls  
+hosts.txt
+```
 
