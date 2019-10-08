@@ -1,3 +1,8 @@
+# Autors  
++ Adrian Narvaez  
++ Sergi Iserte  
++ Gustavo Tello
+
 Document pel grup  de la fila 3.
 
 # Internet sense DNS
