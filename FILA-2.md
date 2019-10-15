@@ -16,8 +16,6 @@
 cat hosts.txt /etc/hosts | sort -u > /etc/hosts
 ```
 
-
-
 ## Condiciones para solicitar un registro:
   
 - El domain name solicitado no puede estar repetido en el archivo `hosts.txt` mas reciente, si se solicita el mismo domain name mas de una vez se dará prioridad al primero y se informara a los posteriores que actualices su solicitud.
@@ -28,9 +26,10 @@ cat hosts.txt /etc/hosts | sort -u > /etc/hosts
 ```bash
 <ip>	www.mydomain.org	mydomain.org
 ```
+
 ## Anexo
 
-*Ejemplo hosts.txt:*
+Ejemplo `hosts.txt`:
 
 ```bash
 10.200.243.212 www.websergi.com
@@ -39,7 +38,7 @@ cat hosts.txt /etc/hosts | sort -u > /etc/hosts
 10.200.243.208 www.marcserv.com
 ```
   
-**Cómo** obtener el fichero hosts.txt, mediante ssh:
+**Cómo** obtener el fichero hosts.txt, mediante _ssh_:
 
 ```
 $ scp anonymous@10.200.243.209://home/anonymous/hosts.txt .
