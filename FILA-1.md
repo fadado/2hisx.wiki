@@ -1,31 +1,33 @@
-# PRÁCTICA INTERNET ABANS DE DNS
+# PRÁCTICA INTERNET ANTES DE DNS
 
-### Autores:
-> Miguel Amorós  
-> Walid El Harrak  
-> Jordi Quirós  
-> Pere Canet  
-> Adrián Quintero  
+## Autores:
 
-- Para esta práctica utilizaremos dos ficheros:
-  + __HOSTS.TXT__
-  + __LOCAL.TXT__
++ Miguel Amorós
++ Walid El Harrak
++ Jordi Quirós
++ Pere Canet
++ Adrià Quintero
 
-- Nuestro fichero MF(_Master File_) será el fichero __HOSTS.TXT__, que lo tendrá el administrador MF. En nuestro caso lo tendrá el host i03.
+Para esta práctica utilizaremos dos ficheros:
+  + _HOSTS.TXT_
+  + _LOCAL.TXT_
 
-- En el fichero _LOCAL.TXT_ será donde localmente cada host añadiremos nuestra IP y FQDN, siguiendo las directrices de *hostname(7)*.
+Nuestro fichero MF(_Master File_) será el fichero _HOSTS.TXT_, que lo tendrá el administrador MF. En nuestro caso lo tendrá el host i03.
 
-- Cada admin de host comunicará al admin MasterFile por teléfono 93 445 96 80 que tiene una nueva actualización para el `/etc/hosts`.
+En el fichero _LOCAL.TXT_ será donde localmente cada host añadiremos nuestra IP y FQDN, siguiendo las directrices de *hostname(7)*.
 
-  + Cada admin de host en el fichero LOCAL.TXT tendrá apuntado su IP con su FQDN.
-  + Ejemplo i05:  
+Cada admin de host comunicará al admin MasterFile por teléfono (93 445 96 80) que tiene una nueva actualización para el fichero _/etc/hosts_.
 
-   `10.200.243.205  miguel.barcelona.cat`
+Cada admin de host en el fichero _LOCAL.TXT_ tendrá apuntado su IP con su FQDN.
 
-- El administrador MF se conectará con él mediante <u>SCP</u> para copiar su archivo LOCAL.TXT.
+Ejemplo i05: 
+
+`10.200.243.205  miguel.barcelona.cat`
+
+El administrador MF se conectará con él mediante SCP para copiar su archivo _LOCAL.TXT_.
 Después realizará los siguientes procesos:
-  + Compará mediante un script su archivo con el archivo HOSTS.TXT
-  + Actualizá el archivo con los nuevos cambios
-  + Actualizará el fichero /etc/hosts
-  + Contactará de nuevo con admin host para enviarle el nuevo /etc/hosts
 
+  1. Comparará mediante un script su archivo con el archivo _HOSTS.TXT_
+  1. Actualizá el archivo con los nuevos cambios
+  1. Actualizará el fichero _/etc/hosts_
+  1. Contactará de nuevo con admin host para enviarle el nuevo _/etc/hosts_
