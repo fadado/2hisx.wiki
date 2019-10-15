@@ -1,4 +1,5 @@
 # Autores:
+
 * Marc Gómez
 * Jorge Pastor
 * Pau Martin
@@ -30,6 +31,7 @@ cat hosts.txt /etc/hosts | sort -u > /etc/hosts
 ## Anexo
 
 *Ejemplo hosts.txt:*
+
 ```bash
 10.200.243.212 www.websergi.com
 10.200.243.210 www.servpau.es
