@@ -22,7 +22,7 @@ Cada admin de host en el fichero _LOCAL.TXT_ tendrá apuntado su IP con su FQDN.
 
 Ejemplo i05: 
 
-`10.200.243.205  miguel.barcelona.cat`
+    10.200.243.205  miguel.barcelona.cat
 
 El administrador MF se conectará con él mediante SCP para copiar su archivo _LOCAL.TXT_.
 Después realizará los siguientes procesos:
